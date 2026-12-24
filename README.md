@@ -183,6 +183,6 @@ Based on empirical data analysis and SQL insights, we recommend four targeted in
 
 ---
 
-## Built By Jayesh
+## Built By Harshita
 *Data Analyst*
-[LinkedIn](https://www.linkedin.com/in/jayesh-s-5566b9220/) · [Portfolio](https://jayesh-analytics.github.io/)
+[LinkedIn](https://www.linkedin.com/in/harshita-ab0249258) · [Portfolio]()
